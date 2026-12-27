@@ -1,6 +1,8 @@
 # F2 Print
 
-Unofficial Android app to print pictures on the FlashToy F2 thermal printer. Android 9 or later.
+Unofficial Android app to print on the FlashToy F2 thermal printer. Android 9 or later.
+
+
 
 ## Install
 Open the Actions tab, pick the latest "Build APK" run and download `f2-print-apk`.
@@ -8,7 +10,7 @@ Unzip it on the phone and install the APK. Before installing a newer build, unin
 the old one (each build is signed with a different debug key).
 
 ## First use
-1. Pair `FlashToy-F2-XXXX` (not the `_BLE` one) in Android's Bluetooth settings.
+1. Pair `FlashToy-F2-XXXX` (not the `_BLE` one) in Android's Bluetooth settings. Sometimes pairing is not needed and the printer will be found automatically.
 2. In the app, import `sbox.json`, the byte table the printer expects. It is not included here.
    It comes from https://github.com/kmakkar20213/f2print (no license stated).
 
