@@ -1,4 +1,4 @@
-# F2 Print
+# FlashToy-F2 Print
 
 Unofficial Android app to print on the FlashToy F2 thermal printer. Android 9 or later.
 
