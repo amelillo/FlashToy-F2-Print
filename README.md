@@ -2,6 +2,7 @@
 
 Unofficial Android app to print on the FlashToy F2 thermal printer. Android 9 or later.
 
+<img width="2100" height="1400" alt="test_print" src="https://github.com/user-attachments/assets/1dade670-53e5-4e53-b996-812011480ae0" />
 
 
 ## Install
